@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Logo.png">
+  
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+ 
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<body>
+
+   <!-- Navbar Start -->
+   <div class="Ahmed1">
+    <img src="Logo.png" alt="Super Mart Logo" width="40" height="40" class="me-2">
+    <h1 id="h1sattar">Super Mart</h1>
+    <button class="toggle-btn" onclick="document.querySelector('.Ahmed2').classList.toggle('show')">☰</button>
+    <ul class="Ahmed2">
+        <li class="Ahmedli1" onclick="navigate('Home')">Home
+            <hr>
+        </li>
+        <li class="Ahmedli1" onclick="navigate('About')">About
+            <hr>
+        </li>
+        <li class="Ahmedli1" onclick="navigate('Products')">Products
+            <hr>
+        </li>
+        <li class="Ahmedli1" onclick="navigate('Contact')">Contact
+            <hr>
+        </li>
+        <li class="Ahmedli1" onclick="loginFunction()">Login
+            <hr>
+        </li>
+    </ul>
+    <form class="d-flex ms-3" onsubmit="searchFunction(event)">
+        <input class="form-control me-2" type="text" placeholder="Search" id="searchInput">
+        <button class="btn btn-outline-light">Search</button>
+    </form>
+</div>
+<!-- Navbar End -->
+<br>
+<br>
+
+    <div class="content" id="mainContent">
+        <h1>Welcome to Super Mart</h1>
+        <p>Your one-stop shop for everything you need.</p>
+    </div>
+
+<br>
+<br>
+<h1 id="SattarSpecial">Super Mart Special</h1>
+ <div id="smain">
+
+    <div class="slider">
+        <div class="slides">
+            <div class="slide"><img src="s1 (1).png" alt="Image 1"></div>
+            <div class="slide"><img src="s1 (2).png" alt="Image 2"></div>
+            <div class="slide"><img src="s1 (3).png" alt="Image 3"></div>
+        </div>
+    </div>
+
+</div>
+
+<br>
+<br>
+<h1 id="SattarSpecial">Premium Products</h1>
+
+    <div class="container">
+        <div class="card">
+            <img src="1.png" alt="Card Image" style="width:100%">
+            <h2>Groceries</h2>
+            <p class="price">$19.99</p>
+            <p>Rice, flour, lentils, sugar, salt, spices, and cooking oil</p>
+            <button onclick="addToCart('Groceries', 19.99)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="2.png" alt="Card Image" style="width:100%">
+            <h2>Beverages</h2>
+            <p class="price">$29.99</p>
+            <p>Bottled water, soft drinks, tea, coffee, and juices</p>
+            <button onclick="addToCart('Beverages', 29.99)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="3.png" alt="Card Image" style="width:100%">
+            <h2>Snacks</h2>
+            <p class="price">$39.99</p>
+            <p>Biscuits, chips, chocolates, and candies</p>
+            <button onclick="addToCart('Snacks', 39.99)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="4.png" alt="Card Image" style="width:100%">
+            <h2>Dairy Products</h2>
+            <p class="price">$19.99</p>
+            <p>Milk, yogurt, butter, and cheese</p>
+            <button onclick="addToCart('Dairy Products', 19.99)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="5.png" alt="Card Image" style="width:100%">
+            <h2>Bakery Items</h2>
+            <p class="price">$29.99</p>
+            <p>Bread, buns, and cakes</p>
+            <button onclick="addToCart('Bakery Items', 29.99)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="6.png" alt="Card Image" style="width:100%">
+            <h2>Frozen Foods</h2>
+            <p class="price">$39.99</p>
+            <p>Frozen vegetables, meat, chicken, and ready-to-eat meals</p>
+            <button onclick="addToCart('Frozen Foods', 39.99)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="7.png" alt="Card Image" style="width:100%">
+            <h2>Fruits and Vegetables</h2>
+            <p class="price">$19.99</p>
+            <p>Fresh seasonal fruits and vegetables</p>
+            <button onclick="addToCart('Fruits and Vegetables', 19.99)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="8.png" alt="Card Image" style="width:100%">
+            <h2>Household Cleaning Items</h2>
+            <p class="price">$29.99</p>
+            <p>Dishwashing liquid, detergents, floor cleaners, and garbage bags</p>
+            <button onclick="addToCart('Household Cleaning Items', 29.99)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="9.png" alt="Card Image" style="width:100%">
+            <h2>Personal Care</h2>
+            <p class="price">$39.99</p>
+            <p>Shampoo, soap, toothpaste, and skincare products</p>
+            <button onclick="addToCart('Personal Care', 39.99)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="10.png" alt="Card Image" style="width:100%">
+            <h2>Baby Products</h2>
+            <p class="price">$19.99</p>
+            <p>Diapers, baby wipes, and baby food.</p>
+            <button onclick="addToCart('Baby Products', 19.99)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="11.png" alt="Card Image" style="width:100%">
+            <h2>Stationery</h2>
+            <p class="price">$29.99</p>
+            <p>Notebooks, pens, pencils, and adhesive tapes</p>
+            <button onclick="addToCart('Stationery', 29.99)">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="12.png" alt="Card Image" style="width:100%">
+            <h2>Health and Wellness</h2>
+            <p class="price">$39.99</p>
+            <p>Over-the-counter medicines, vitamins, and first-aid kits</p>
+            <button onclick="addToCart('Health and Wellness', 39.99)">Add to Cart</button>
+        </div>
+    </div>
+<br>
+<br>
+
+<div>
+<h1 id="SattarSpecial">Our Story</h1>
+<h5>We are a team of five passionate students—Abdul Sattar, Anass Khan, Muhammad Ahmed, Abbas Zaidi, and Muhammad Siraj—from APTECH Gulshan-e-Hadeed Center, part of the PR2-2024-08A batch. As aspiring Front-End Developers, we came together to create this project as a testament to our learning and dedication.
+    
+    Our journey began with a vision to design an intuitive, user-friendly website for a virtual supermarket. Through teamwork, creativity, and the skills acquired at APTECH, we built Super Mart to offer a streamlined and engaging shopping experience.
+    
+    We extend our heartfelt gratitude to Sir Muhammad Asif for his unwavering guidance and mentorship. His support was instrumental in helping us bring our project to life. Additionally, we thank the entire team at APTECH Gulshan-e-Hadeed for providing us with the resources and opportunities to explore our potential.
+    
+    This project is not just a milestone in our academic journey but a stepping stone toward a brighter future in web development. Thank you for visiting Super Mart, and we hope you enjoy exploring what we’ve built!</h5>
+</div>
+
+<br>
+
+<a href="https://wa.me/923046585559" class="btn btn-success rounded-circle whatsapp-btn position-fixed" style="bottom: 20px; right: 20px;">
+    <i class="bi bi-whatsapp fs-4"></i>
+</a>
+
+    <div class="cart-icon" onclick="viewCart()">&#x1F6D2;</div>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Super Mart is committed to providing the best products at affordable prices. Shop with confidence!</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#" onclick="navigate('Home')">Home</a></li>
+                    <li><a href="#" onclick="navigate('About')">About</a></li>
+                    <li><a href="#" onclick="navigate('Products')">Products</a></li>
+                    <li><a href="#" onclick="navigate('Contact')">Contact</a></li>
+                </ul>
+            </div>
+
+        
+              
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+            <p>Email: supermart@gmail.com </p>
+            <p>Phone: +92 (335) 000-4563 </p>
+            <div class="social-icons">
+                <span>Follow us:</span>
+                <a href="https://www.facebook.com/sattarmarketer1" aria-label="Facebook"><img src="https://img.icons8.com/color/48/facebook.png" alt="Facebook"></a>
+                <a href="https://www.twitter.com/sattarmarketer" aria-label="Twitter"><img src="https://img.icons8.com/color/48/twitter.png" alt="Twitter"></a>
+                <a href="https://www.linkedin.com/in/codingsattar/" aria-label="LinkedIn"><img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn"></a>
+                <a href="https://www.instagram.com/sattarmarketer/" aria-label="Instagram"><img src="https://img.icons8.com/color/48/instagram-new.png" alt="Instagram"></a>
+            </div>
+        </div>
+    </div>
+
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 My Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script>
+        function searchFunction() {
+            const query = document.getElementById('searchInput').value;
+            alert('Search for: ' + query);
+        }
+
+        function loginFunction() {
+            alert('Login functionality coming soon!');
+        }
+
+        function addToCart(product, price) {
+            alert(`${product} has been added to your cart at $${price}.`);
+        }
+
+        function viewCart() {
+            alert('Viewing cart functionality coming soon!');
+        }
+
+        function navigate(section) {
+            const mainContent = document.getElementById('mainContent');
+            mainContent.innerHTML = `<h2>${section}</h2><p>Welcome to Super Mart, Your one-stop shop for everything you need. ${section} section of our website.</p>`;
+        }
+    </script>
+
+<script src="script.js"></script>
+</body>
+</html>
